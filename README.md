@@ -16,4 +16,4 @@ Storage: AT24C256C Serial EEPROM for data logging.
 
 Debug/Flash: Standard JTAG/SWD interface.  
 
-Hardware Design FilesSchematic: [link to your combined PDF]PCB Layout: [link to your layout file/image]AuthorDeepak Rajamohanan Embedded Systems EngineerLicenseThis project is released under the MIT License. Feel free to use, modify, and distribute these files for your own projects.
+
